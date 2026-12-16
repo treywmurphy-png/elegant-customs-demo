@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>Elegant Customs LLC | Window Tint &amp; Vinyl | Bardstown, KY</title>
-<meta name="description" content="Elegant Customs LLC, window tint and vinyl in Bardstown, KY. Rated 5.0 from 50 reviews. Call (502) 827-7066.">
+<meta name="description" content="Elegant Customs LLC, window tint and vinyl in Bardstown, KY. Cars, trucks, farm equipment and UTVs. Rated 5.0 from 50 reviews. Request an appointment: (502) 827-7066.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="icon" href="assets/img/favicon.svg?v=1" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/style.css?v=1">
+<link rel="icon" href="assets/img/favicon.svg?v=2" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css?v=2">
 </head>
 <body>
 
@@ -20,119 +20,144 @@
     <span class="brand-text"><b>Elegant Customs</b><small>Tint &amp; Vinyl · Bardstown</small></span>
   </a>
   <nav class="top-nav" aria-label="Main">
+    <a href="#book">Book</a>
     <a href="#services">Services</a>
     <a href="#gallery">Gallery</a>
-    <a href="#book">Book</a>
     <a href="#visit">Visit</a>
   </nav>
-  <a class="top-call" href="tel:+15028277066">(502) 827-7066</a>
+  <a class="top-book" href="#book">Book</a>
 </header>
 
 <main id="top">
   <section class="hero">
-    <picture>
-      <source media="(max-width: 700px)" srcset="assets/img/hero-m.webp?v=1">
-      <img class="hero-img" src="assets/img/hero.webp?v=1" alt="Black luxury car with dark tinted windows" width="1400" height="920" fetchpriority="high">
-    </picture>
-    <span class="sample hero-sample">Sample photo</span>
+    <div class="hero-media">
+      <img class="hero-img" src="assets/img/hero-cybertruck.webp?v=2" alt="Tesla Cybertruck with tinted windows inside the Elegant Customs shop" width="1200" height="691" fetchpriority="high">
+    </div>
     <div class="hero-copy">
-      <div class="crest" aria-hidden="true"><span></span><i>EC</i><span></span></div>
       <p class="eyebrow">Bardstown, Kentucky</p>
-      <h1>Elegant<br><em>Customs</em></h1>
-      <p class="hero-sub">Window Tint <span>✦</span> Vinyl</p>
-      <p class="lede">A clean, finished look for your vehicle, from tinted glass to vinyl wraps and accents.</p>
-      <div class="rating-pill"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 from 50 reviews</div>
-      <div class="hero-cta">
-        <a class="btn btn-gold" href="#book">Book an appointment</a>
-        <a class="btn btn-line" href="tel:+15028277066">Call (502) 827-7066</a>
+      <h1>Elegant <em>Customs</em></h1>
+      <p class="hero-sub">Window Tint <span>✦</span> Vinyl <span>✦</span> Farm &amp; UTV</p>
+      <div class="rating-pill"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 from 50 reviews <small>on TintFinder</small></div>
+    </div>
+  </section>
+
+  <section class="book" id="book">
+    <div class="wrap">
+      <div class="book-head">
+        <p class="kicker gold">Appointments</p>
+        <h2>Request an <em>appointment</em></h2>
+        <p class="appt-note">Appointment only — we'll text you back to confirm.</p>
       </div>
+
+      <form class="form" id="bookForm" novalidate>
+        <fieldset class="chips-set">
+          <legend><span class="step">1</span> Service</legend>
+          <div class="chips" data-name="service">
+            <label class="chip"><input type="radio" name="service" value="Window Tint"><span>Window Tint</span></label>
+            <label class="chip"><input type="radio" name="service" value="Vinyl Wrap"><span>Vinyl Wrap</span></label>
+            <label class="chip"><input type="radio" name="service" value="Decals/Accents"><span>Decals/Accents</span></label>
+            <label class="chip"><input type="radio" name="service" value="Farm/UTV"><span>Farm/UTV</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="vehicle"><span class="step">2</span> Vehicle</label>
+          <input type="text" id="vehicle" name="vehicle" placeholder="Year, make and model" autocomplete="off">
+        </div>
+
+        <fieldset class="chips-set tint-only">
+          <legend><span class="step">3</span> Tint coverage <small>(optional)</small></legend>
+          <div class="chips" data-name="coverage">
+            <label class="chip"><input type="radio" name="coverage" value="Full vehicle"><span>Full vehicle</span></label>
+            <label class="chip"><input type="radio" name="coverage" value="Front two windows"><span>Front two windows</span></label>
+            <label class="chip"><input type="radio" name="coverage" value="Windshield strip"><span>Windshield strip</span></label>
+            <label class="chip"><input type="radio" name="coverage" value="Not sure"><span>Not sure</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="chips-set tint-only">
+          <legend><span class="step">4</span> Shade <small>(optional)</small></legend>
+          <div class="chips" data-name="shade">
+            <label class="chip chip-shade"><input type="radio" name="shade" value="5% Limo"><span><i class="sw sw5"></i>5% Limo</span></label>
+            <label class="chip chip-shade"><input type="radio" name="shade" value="20%"><span><i class="sw sw20"></i>20%</span></label>
+            <label class="chip chip-shade"><input type="radio" name="shade" value="35%"><span><i class="sw sw35"></i>35%</span></label>
+            <label class="chip chip-shade"><input type="radio" name="shade" value="50%"><span><i class="sw sw50"></i>50%</span></label>
+            <label class="chip"><input type="radio" name="shade" value="Help me pick"><span>Help me pick</span></label>
+          </div>
+        </fieldset>
+
+        <div class="row2">
+          <div class="field">
+            <label for="day"><span class="step">5</span> Preferred day <small>(optional)</small></label>
+            <input type="text" id="day" name="day" placeholder="e.g. Thursday" autocomplete="off">
+          </div>
+          <fieldset class="chips-set">
+            <legend>Time</legend>
+            <div class="chips chips-2" data-name="time">
+              <label class="chip"><input type="radio" name="time" value="Morning"><span>Morning</span></label>
+              <label class="chip"><input type="radio" name="time" value="Afternoon"><span>Afternoon</span></label>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="row2">
+          <div class="field">
+            <label for="name"><span class="step">6</span> Your name</label>
+            <input type="text" id="name" name="name" placeholder="First and last name" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="(502) 555-0123" autocomplete="tel" inputmode="tel">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="notes">Notes <small>(optional)</small></label>
+          <textarea id="notes" name="notes" rows="2" placeholder="Anything else we should know?"></textarea>
+        </div>
+
+        <p class="form-err" id="formErr" hidden>Please choose a service and fill in your vehicle, name and phone.</p>
+        <button class="btn btn-gold btn-big" type="submit">Request Appointment</button>
+        <p class="form-fine">Opens a text to (502) 827-7066 with your details filled in. Nothing is sent until you press send.</p>
+        <p class="form-call">Rather call? <a href="tel:+15028277066">(502) 827-7066</a></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <div class="wrap rev-inner">
+      <span class="rev-score">5.0</span>
+      <span class="rev-txt"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><span>from <b>50 reviews</b> on TintFinder</span></span>
     </div>
   </section>
 
   <section class="services" id="services">
     <div class="wrap">
       <p class="kicker">What we do</p>
-      <h2>Tint &amp; vinyl, <em>done right</em></h2>
+      <h2>Services</h2>
       <div class="rule" aria-hidden="true"><span></span><i>✦</i><span></span></div>
       <div class="svc-grid">
-        <article class="svc">
-          <span class="svc-num">I</span>
-          <h3>Window Tint</h3>
-          <p>Tint for your vehicle's windows for a darker, more finished look and a cooler, more private cabin.</p>
-        </article>
-        <article class="svc">
-          <span class="svc-num">II</span>
-          <h3>Vinyl Wraps</h3>
-          <p>Change the look of your ride with a vinyl wrap, full or partial, in the finish you want.</p>
-        </article>
-        <article class="svc">
-          <span class="svc-num">III</span>
-          <h3>Decals &amp; Accents</h3>
-          <p>Vinyl decals, stripes and accent pieces that add a custom touch without a full wrap.</p>
-        </article>
+        <article class="svc"><h3>Window Tint</h3><p>Tint for your vehicle's windows for a darker, more finished look.</p></article>
+        <article class="svc"><h3>Vinyl Wraps</h3><p>Change the look of your ride with a vinyl wrap, full or partial.</p></article>
+        <article class="svc"><h3>Decals &amp; Accents</h3><p>Vinyl decals, stripes and accent pieces for a custom touch.</p></article>
+        <article class="svc"><h3>Farm Equipment &amp; UTVs</h3><p>Tint for tractors, side-by-sides and other equipment cabs.</p></article>
       </div>
-      <p class="svc-note">Not sure what fits your vehicle? Call <a href="tel:+15028277066">(502) 827-7066</a> and talk it over.</p>
-    </div>
-  </section>
-
-  <section class="reviews" id="reviews">
-    <div class="wrap rev-inner">
-      <p class="kicker gold">Customer reviews</p>
-      <div class="rev-score">5.0</div>
-      <div class="stars big" aria-label="5 out of 5 stars">★★★★★</div>
-      <p class="rev-count">from <b>50 reviews</b> on TintFinder</p>
-      <p class="rev-line">A perfect rating from customers who trusted Elegant Customs with their vehicles.</p>
     </div>
   </section>
 
   <section class="gallery" id="gallery">
     <div class="wrap">
-      <p class="kicker">Gallery</p>
-      <h2>The <em>look</em></h2>
+      <p class="kicker">Our work</p>
+      <h2>Recent <em>jobs</em></h2>
       <div class="rule" aria-hidden="true"><span></span><i>✦</i><span></span></div>
       <div class="gal-grid">
-        <figure class="g g-tall"><img src="assets/img/g-front.webp?v=1" alt="Front of a black luxury car" width="1000" height="1500"><span class="sample">Sample photo</span></figure>
-        <figure class="g"><img src="assets/img/g-wrap.webp?v=1" alt="Two installers holding a sheet of film in front of a car" width="1200" height="799"><span class="sample">Sample photo</span></figure>
-        <figure class="g"><img src="assets/img/g-finish.webp?v=1" alt="Hand wiping the glossy black finish of a car" width="1000" height="1500"><span class="sample">Sample photo</span></figure>
-        <figure class="g"><img src="assets/img/g-film.webp?v=1" alt="Installer smoothing film onto a black car panel" width="1000" height="1500"><span class="sample">Sample photo</span></figure>
-        <figure class="g"><img src="assets/img/band.webp?v=1" alt="Dark luxury sedan parked on a city street" width="1200" height="1800"><span class="sample">Sample photo</span></figure>
-        <figure class="g g-tall"><img src="assets/img/g-bentley.webp?v=1" alt="Close-up of the front of a black luxury SUV" width="1000" height="1250"><span class="sample">Sample photo</span></figure>
+        <figure class="g g-wide"><img src="assets/img/hero-cybertruck.webp?v=2" alt="Tesla Cybertruck in the Elegant Customs shop" width="1200" height="691"><figcaption>Tesla Cybertruck</figcaption></figure>
+        <figure class="g"><img src="assets/img/ram-2500.webp?v=2" alt="Black lifted Ram 2500 with tinted windows" width="1200" height="529" style="object-position:55% 50%"><figcaption>Ram 2500</figcaption></figure>
+        <figure class="g"><img src="assets/img/silverado.webp?v=2" alt="Red Chevy Silverado High Country with tinted windows" width="1200" height="572"><figcaption>Chevy Silverado High Country</figcaption></figure>
+        <figure class="g"><img src="assets/img/land-rover.webp?v=2" alt="White Land Rover Discovery with tinted windows" width="1200" height="553"><figcaption>Land Rover Discovery</figcaption></figure>
+        <figure class="g g-tall"><img src="assets/img/quadtrac.webp?v=2" alt="Case IH Quadtrac 470 tractor with tinted cab" width="1200" height="930" style="object-position:45% 50%"><figcaption>Case IH Quadtrac 470</figcaption></figure>
+        <figure class="g"><img src="assets/img/can-am.webp?v=2" alt="Tan Can-Am Defender side-by-side with tinted windows" width="998" height="591"><figcaption>Can-Am Defender</figcaption></figure>
       </div>
-      <p class="gal-note">Sample photos shown. <a href="https://www.facebook.com/ElegantCustomsTint" target="_blank" rel="noopener">See Elegant Customs' own work on Facebook →</a></p>
-    </div>
-  </section>
-
-  <section class="book" id="book">
-    <div class="wrap book-grid">
-      <div class="book-intro">
-        <p class="kicker gold">Appointments</p>
-        <h2>Book your <em>visit</em></h2>
-        <p>Fill this out and it opens a text to Elegant Customs with your details already filled in. Just hit send.</p>
-        <p class="book-call">Prefer to call? <a href="tel:+15028277066">(502) 827-7066</a></p>
-      </div>
-      <form class="form" id="bookForm" novalidate>
-        <label>Your name
-          <input type="text" name="name" autocomplete="name" placeholder="First and last name" required>
-        </label>
-        <label>Vehicle
-          <input type="text" name="vehicle" placeholder="Year, make and model" required>
-        </label>
-        <label>Service
-          <select name="service" required>
-            <option value="">Choose a service</option>
-            <option>Window tint</option>
-            <option>Vinyl wrap</option>
-            <option>Decals &amp; accents</option>
-            <option>Not sure yet</option>
-          </select>
-        </label>
-        <label>Preferred day
-          <input type="text" name="day" placeholder="e.g. Thursday afternoon" required>
-        </label>
-        <p class="form-err" id="formErr" hidden>Please fill in your name, vehicle, service and preferred day.</p>
-        <button class="btn btn-gold btn-full" type="submit">Send request by text</button>
-        <p class="form-fine">Opens your messaging app. Nothing is sent until you press send.</p>
-      </form>
     </div>
   </section>
 
@@ -140,9 +165,9 @@
     <div class="wrap visit-grid">
       <div class="visit-card">
         <p class="kicker">Hours</p>
-        <h3>Call for hours</h3>
-        <p>Hours can vary, so give us a call or send a booking request to set up a time.</p>
-        <a class="btn btn-line" href="tel:+15028277066">Call (502) 827-7066</a>
+        <h3>Mon–Fri 8:30–4</h3>
+        <p class="appt">Appointment only</p>
+        <p class="confirm">Call to confirm.</p>
       </div>
       <div class="visit-card">
         <p class="kicker">Location</p>
@@ -155,6 +180,7 @@
         </div>
       </div>
     </div>
+    <div class="wrap cta-again"><a class="btn btn-gold btn-big" href="#book">Request Appointment</a></div>
   </section>
 </main>
 
@@ -172,6 +198,6 @@
   <a href="https://maps.google.com/?q=802+Pennebaker+Ave,+Bardstown,+KY+40004" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>Directions</a>
 </nav>
 
-<script src="assets/js/main.js?v=1"><\/script>
+<script src="assets/js/main.js?v=2"><\/script>
 </body>
 </html>
