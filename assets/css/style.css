@@ -105,6 +105,11 @@ small{font-size:.85em}
 .g figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 7px;text-align:left;font-size:12px;letter-spacing:.08em;color:#f3ecdf;background:linear-gradient(180deg,transparent,rgba(0,0,0,.78))}
 
 /* visit */
+.find-us{margin-bottom:14px;text-align:center}
+.find-us .kicker{text-align:left}
+.shop-photo{position:relative;margin:0;overflow:hidden;border:1px solid var(--line);aspect-ratio:1200/633;background:#000}
+.shop-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.shop-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 9px;text-align:left;font-size:13px;letter-spacing:.06em;color:#f3ecdf;background:linear-gradient(180deg,transparent,rgba(0,0,0,.8))}
 .visit{padding:48px 0}
 .visit-grid{display:grid;gap:12px}
 .visit-card{padding:22px 20px;border:1px solid var(--line);background:linear-gradient(180deg,var(--panel),var(--bg2))}
